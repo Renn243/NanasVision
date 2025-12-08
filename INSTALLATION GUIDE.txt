@@ -1,0 +1,48 @@
+INSTALLATION GUIDE
+
+---
+
+INSTALL :
+
+1. Python
+2. Node.js + NPM
+
+---
+
+BACKEND :
+
+1. Buka terminal di folder backend
+
+2. Buat virtual environment:
+
+	python -m venv venv
+
+3. Aktifkan venv:
+
+	venv\Scripts\activate
+
+4. Install dependency:
+
+	pip install fastapi python-multipart uvicorn[standard] ultralytics
+
+5. Jalankan backend:
+
+	uvicorn main:app --reload
+
+   Backend akan berjalan di:
+
+	http://127.0.0.1:8000
+
+---
+
+FRONTEND
+
+1. Buka terminal di folder frontend
+
+2. Install dependency:
+
+	npm install
+
+   Frontend akan tampil pada:
+
+	http://localhost:5173
