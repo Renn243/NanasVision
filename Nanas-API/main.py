@@ -30,7 +30,7 @@ class PredictionResponse(BaseModel):
     message: str
     total: int
     detections: list[Detection]
-    image_result: str\
+    image_result: str
 
 # Endpoint
 @app.post("/predict", response_model=PredictionResponse)
